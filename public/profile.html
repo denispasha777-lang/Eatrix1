@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#edf4e9">
+  <title>Профиль — Eatrix</title>
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='28' fill='%23477456'/%3E%3Cpath d='M50 76C28 67 23 46 34 31c8 12 14 21 16 31 2-18 11-30 22-39 5 22-1 42-22 53Z' fill='%23f5f0e4'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="/">
+        <span class="brand-icon">✽</span>
+        <span>Eatrix</span>
+      </a>
+
+      <div class="sidebar-label">МЕНЮ</div>
+
+      <nav class="nav">
+        <a class="nav-link" href="/">
+          <span>◈</span> Анализ продукта
+        </a>
+        <a class="nav-link" href="/#history">
+          <span>◷</span> История запросов
+        </a>
+        <a class="nav-link active" href="/profile.html">
+          <span>◎</span> Мой профиль
+        </a>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <div class="privacy-mark">⛉</div>
+        <strong>Профиль хранится в браузере</strong>
+        <p>При анализе выбранные настройки передаются ИИ вместе с фото.</p>
+      </div>
+    </aside>
+
+    <main class="main profile-main">
+      <header class="topbar">
+        <div>
+          <div class="top-eyebrow">ПЕРСОНАЛЬНЫЕ НАСТРОЙКИ</div>
+          <h1>Мой профиль</h1>
+        </div>
+        <a class="back-link" href="/">← Вернуться в чат</a>
+      </header>
+
+      <section class="profile-intro">
+        <div>
+          <div class="welcome-kicker">ВАШИ ПРЕДПОЧТЕНИЯ И ЦЕЛИ</div>
+          <h2>Ваши правила.<br><em>Ваш выбор.</em></h2>
+          <p>Настройки помогут Eatrix сопоставить видимый состав с вашими предпочтениями.</p>
+        </div>
+        <div class="profile-orb" aria-hidden="true">✿</div>
+      </section>
+
+      <form id="profile-form" class="settings-grid">
+        <section class="settings-card">
+          <div class="settings-title">
+            <span class="settings-icon">♡</span>
+            <div>
+              <h3>Аллергии и непереносимости</h3>
+              <p>Отметьте то, чего нужно избегать.</p>
+            </div>
+          </div>
+
+          <div class="option-grid">
+            <label class="option"><input type="checkbox" name="allergies" value="арахис"> <span>Арахис</span></label>
+            <label class="option"><input type="checkbox" name="allergies" value="другие орехи"> <span>Другие орехи</span></label>
+            <label class="option"><input type="checkbox" name="allergies" value="молоко или лактоза"> <span>Молоко / лактоза</span></label>
+            <label class="option"><input type="checkbox" name="allergies" value="глютен"> <span>Глютен</span></label>
+            <label class="option"><input type="checkbox" name="allergies" value="соя"> <span>Соя</span></label>
+            <label class="option"><input type="checkbox" name="allergies" value="яйца"> <span>Яйца</span></label>
+          </div>
+
+          <label class="field-label" for="otherAllergies">Другие ингредиенты</label>
+          <input class="text-input" id="otherAllergies" name="otherAllergies" placeholder="Перечислите через запятую">
+          <p class="safety-note">При аллергии всегда сверяйте полную маркировку продукта.</p>
+        </section>
+
+        <section class="settings-card">
+          <div class="settings-title">
+            <span class="settings-icon">☘</span>
+            <div>
+              <h3>Пищевые предпочтения</h3>
+              <p>Выберите подходящие варианты.</p>
+            </div>
+          </div>
+
+          <div class="option-grid">
+            <label class="option"><input type="checkbox" name="diets" value="веганство"> <span>Веганство</span></label>
+            <label class="option"><input type="checkbox" name="diets" value="вегетарианство"> <span>Вегетарианство</span></label>
+            <label class="option"><input type="checkbox" name="diets" value="кето"> <span>Кето</span></label>
+            <label class="option"><input type="checkbox" name="diets" value="халяль"> <span>Халяль</span></label>
+            <label class="option"><input type="checkbox" name="diets" value="без добавленного сахара"> <span>Без добавленного сахара</span></label>
+            <label class="option"><input type="checkbox" name="diets" value="минимум добавок"> <span>Меньше добавок</span></label>
+          </div>
+        </section>
+
+        <section class="settings-card">
+          <div class="settings-title">
+            <span class="settings-icon">↗</span>
+            <div>
+              <h3>Личные цели</h3>
+              <p>Они помогают сформировать контекст ответа.</p>
+            </div>
+          </div>
+
+          <div class="option-grid">
+            <label class="option"><input type="checkbox" name="goals" value="сбалансированное питание"> <span>Сбалансированное питание</span></label>
+            <label class="option"><input type="checkbox" name="goals" value="снижение веса"> <span>Снижение веса</span></label>
+            <label class="option"><input type="checkbox" name="goals" value="набор мышечной массы"> <span>Набор мышечной массы</span></label>
+            <label class="option"><input type="checkbox" name="goals" value="минимизация добавок"> <span>Меньше добавок</span></label>
+            <label class="option"><input type="checkbox" name="goals" value="контроль сахара"> <span>Контроль сахара</span></label>
+            <label class="option"><input type="checkbox" name="goals" value="больше клетчатки"> <span>Больше клетчатки</span></label>
+          </div>
+        </section>
+
+        <section class="settings-card">
+          <div class="settings-title">
+            <span class="settings-icon">＋</span>
+            <div>
+              <h3>Медицинский контекст</h3>
+              <p>Не заменяет рекомендации врача.</p>
+            </div>
+          </div>
+
+          <div class="option-grid">
+            <label class="option"><input type="checkbox" name="conditions" value="диабет"> <span>Диабет</span></label>
+            <label class="option"><input type="checkbox" name="conditions" value="гастрит"> <span>Гастрит</span></label>
+            <label class="option"><input type="checkbox" name="conditions" value="другое состояние здоровья"> <span>Другое состояние</span></label>
+          </div>
+
+          <label class="field-label" for="notes">Дополнительный контекст</label>
+          <textarea class="text-input notes-input" id="notes" name="notes" placeholder="Не добавляйте сюда сведения, которыми не хотите делиться с ИИ."></textarea>
+        </section>
+
+        <div class="save-row">
+          <p id="save-status">Профиль сохраняется в этом браузере.</p>
+          <div class="save-buttons">
+            <button class="secondary-button" type="button" id="clear-profile">Сбросить</button>
+            <button class="primary-button" type="submit">Сохранить профиль</button>
+          </div>
+        </div>
+      </form>
+
+      <p class="disclaimer">
+        Не добавляйте чувствительные сведения, которыми не хотите делиться с ИИ-сервисом.
+        При аллергии или заболевании ориентируйтесь на маркировку продукта и рекомендации специалиста.
+      </p>
+    </main>
+  </div>
+  <input
+  class="text-input"
+  id="otherAllergies"
+  name="otherAllergies"
+  maxlength="300"
+  placeholder="Перечислите через запятую"
+>
+<textarea
+  class="text-input notes-input"
+  id="notes"
+  name="notes"
+  maxlength="500"
+  placeholder="Не добавляйте сюда сведения, которыми не хотите делиться с ИИ."
+></textarea>
+
+  <script src="/profile.js" defer></script>
+</body>
+</html>

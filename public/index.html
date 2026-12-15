@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#edf4e9">
+  <title>Eatrix — осознанный выбор продуктов</title>
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='28' fill='%23477456'/%3E%3Cpath d='M50 76C28 67 23 46 34 31c8 12 14 21 16 31 2-18 11-30 22-39 5 22-1 42-22 53Z' fill='%23f5f0e4'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="/">
+        <span class="brand-icon">✽</span>
+        <span>Eatrix</span>
+      </a>
+
+      <div class="sidebar-label">МЕНЮ</div>
+
+      <nav class="nav">
+        <a class="nav-link active" data-page="chat" href="/#chat">
+          <span>◈</span> Анализ продукта
+        </a>
+        <a class="nav-link" data-page="history" href="/#history">
+          <span>◷</span> История запросов
+        </a>
+        <a class="nav-link" href="/profile.html">
+          <span>👤</span> Мой профиль
+        </a>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <div class="privacy-mark">⛉</div>
+        <strong>Ваши данные под контролем</strong>
+        <p>Профиль хранится в браузере. API-ключ остаётся на сервере.</p>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <div class="top-eyebrow" id="top-eyebrow">ПОМОЩНИК ПО СОСТАВУ</div>
+          <h1 id="page-title">Разбор продукта</h1>
+        </div>
+
+        <a class="profile-chip" href="/profile.html">
+          <span class="avatar">✿</span>
+          <span id="profile-chip-text">Настроить профиль</span>
+          <span aria-hidden="true">↗</span>
+        </a>
+      </header>
+
+      <section class="page-view active" id="chat-page">
+        <section class="welcome">
+          <div>
+            <div class="welcome-kicker">Осознанный выбор начинается с ясности</div>
+            <h2>Что сегодня<br><em>в вашей корзине?</em></h2>
+            <p>
+              Прикрепите фото этикетки. Eatrix поможет разобрать состав,
+              объяснить обозначения добавок и учесть ваши предпочтения.
+            </p>
+          </div>
+
+          <div class="hero-object" aria-hidden="true">
+            <div class="object-orbit"></div>
+            <div class="object-leaf leaf-a"></div>
+            <div class="object-leaf leaf-b"></div>
+            <div class="object-fruit"></div>
+            <span class="object-spark spark-a">✦</span>
+            <span class="object-spark spark-b">✧</span>
+          </div>
+        </section>
+
+        <section class="chat-card">
+          <div class="chat-header">
+            <div class="assistant-avatar">✤</div>
+            <div>
+              <strong>Eatrix — помощник по питанию</strong>
+              <span><i class="status-dot"></i> Готов разобрать этикетку</span>
+            </div>
+            <button class="icon-button" id="clear-chat" type="button" title="Очистить чат">↺</button>
+          </div>
+
+          <div class="messages" id="messages" aria-live="polite">
+            <article class="message assistant-message">
+              <div class="message-avatar">✳</div>
+              <div class="bubble">
+                <p>Здравствуйте! Пришлите чёткое фото состава, и я помогу разобраться, что указано на этикетке.</p>
+                <p class="bubble-hint">Снимите список ингредиентов целиком, без бликов и размытия.</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="upload-preview" id="upload-preview" hidden>
+            <img id="preview-image" alt="Предпросмотр этикетки">
+            <div class="preview-meta">
+              <strong id="file-name">Фото этикетки</strong>
+              <span>Готово к отправке</span>
+            </div>
+            <button class="remove-image" id="remove-image" type="button" aria-label="Удалить фото">×</button>
+          </div>
+
+          <form class="composer" id="chat-form">
+            <input id="image-input" type="file" accept="image/jpeg,image/png,image/webp" hidden>
+            <button class="attach-button" id="attach-button" type="button" title="Добавить фото">＋</button>
+            <textarea id="question" rows="1" placeholder="Например: что означает E-104?"></textarea>
+            <button class="send-button" id="send-button" type="submit" aria-label="Отправить">↑</button>
+          </form>
+
+    <div class="chat-footnote">
+      Фото этикетки и сохранённые настройки профиля отправляются сервису ИИ для анализа.
+      Не указывайте сведения, которыми не хотите делиться. Ответ — информационная подсказка,
+      а не медицинская рекомендация.
+      <a href="/profile.html">Настроить профиль</a>
+      </div>
+        </section>
+
+        <div class="traffic-legend">
+          <span><i class="legend-dot green-dot"></i> Явных совпадений не замечено</span>
+          <span><i class="legend-dot yellow-dot"></i> Стоит перепроверить</span>
+          <span><i class="legend-dot red-dot"></i> Возможное совпадение с ограничением</span>
+        </div>
+      </section>
+
+      <section class="page-view" id="history-page">
+        <section class="history-intro">
+          <div>
+            <div class="welcome-kicker">ВАШИ ПРЕДЫДУЩИЕ ПРОВЕРКИ</div>
+            <h2>История <em>разборов</em></h2>
+            <p>История хранится в этом браузере. Фотографии этикеток не сохраняются.</p>
+          </div>
+          <button class="secondary-button" id="clear-history" type="button">Очистить историю</button>
+        </section>
+
+        <div class="history-list" id="history-list"></div>
+      </section>
+
+      <div class="disclaimer">
+        Eatrix — информационный помощник, а не медицинское устройство. Он может ошибиться при чтении фото.
+        При аллергии проверяйте полную маркировку, включая предупреждения о следах аллергенов.
+        E-код сам по себе не является оценкой опасности добавки; правила применения зависят от страны и категории продукта.
+      </div>
+    </main>
+  </div>
+
+  <script src="/app.js" defer></script>
+</body>
+</html>
